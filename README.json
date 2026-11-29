@@ -49,7 +49,7 @@
                 "open_issues": 8,
                 "owner": "FoundationAgents",
                 "repo": "awesome-foundation-agents",
-                "stars": 2235,
+                "stars": 2234,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:32.490Z"
@@ -186,7 +186,7 @@
                 "open_issues": 12,
                 "owner": "paradigmxyz",
                 "repo": "evmbench",
-                "stars": 471,
+                "stars": 472,
                 "topics": [
                   "agents",
                   "ai",
@@ -348,8 +348,8 @@
                 "id": 1313945384,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T05:46:55Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-29T00:52:49Z",
+                "open_issues": 8,
                 "owner": "GangGreenTemperTatum",
                 "repo": "stealthbench",
                 "stars": 17,
@@ -436,7 +436,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:06:47.017Z",
+    "last_updated": "2026-11-29T16:10:02.894Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of LLM driven Cyber security Resources",
@@ -448,7 +448,7 @@
       "open_issues": 1,
       "owner": "Ashfaaq98",
       "repo": "awesome-genai-cyberhub",
-      "stars": 67,
+      "stars": 69,
       "topics": [
         "ai",
         "awesome-list",
