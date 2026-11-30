@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "aliasrobotics",
                 "repo": "cai",
-                "stars": 9886,
+                "stars": 9885,
                 "topics": [
                   "artificial-intelligence",
                   "cybersecurity",
@@ -49,7 +49,7 @@
                 "open_issues": 8,
                 "owner": "FoundationAgents",
                 "repo": "awesome-foundation-agents",
-                "stars": 2234,
+                "stars": 2235,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:32.490Z"
@@ -186,7 +186,7 @@
                 "open_issues": 12,
                 "owner": "paradigmxyz",
                 "repo": "evmbench",
-                "stars": 472,
+                "stars": 473,
                 "topics": [
                   "agents",
                   "ai",
@@ -283,7 +283,7 @@
                 "open_issues": 0,
                 "owner": "AgentCyberRange",
                 "repo": "WebExploitBench",
-                "stars": 38,
+                "stars": 39,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:32.490Z"
@@ -327,7 +327,7 @@
                 "id": 1041702792,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T12:06:15Z",
+                "last_commit": "2026-11-30T12:06:07Z",
                 "open_issues": 5,
                 "owner": "cisco-foundation-ai",
                 "repo": "faith",
@@ -348,11 +348,11 @@
                 "id": 1313945384,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:52:49Z",
+                "last_commit": "2026-11-30T14:40:59Z",
                 "open_issues": 8,
                 "owner": "GangGreenTemperTatum",
                 "repo": "stealthbench",
-                "stars": 17,
+                "stars": 18,
                 "topics": [
                   "agents",
                   "benchmark",
@@ -436,7 +436,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:10:02.894Z",
+    "last_updated": "2026-11-30T20:08:59.289Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of LLM driven Cyber security Resources",
